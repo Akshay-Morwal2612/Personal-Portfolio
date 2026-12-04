@@ -8,7 +8,7 @@ const Navbar = () => {
 
     <div className="navbar">
         <div className="logo">
-            <img src="./public/logo.png" alt="LOGO" />
+            <img src="/logo.png" alt="LOGO" />
         </div>
 
         <div className="nav-links">
